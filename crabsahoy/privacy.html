@@ -42,7 +42,7 @@
       <p class="brand">FikraPlay Studio</p>
       <h1>Privacy Policy</h1>
       <p class="app">Crabs Ahoy</p>
-      <p class="date">Effective and last updated: December 20, 2026</p>
+      <p class="date">Last updated: December 21, 2026. Applies from version 1.0.0</p>
     </div>
   </header>
   <main class="wrap" id="policy">
@@ -50,9 +50,10 @@
     <div class="summary">
       <p>The game is intended for <strong>players aged 18 and older</strong>. You don't need an account, and the game does not ask for your name, email address, age or date of birth. Your progress is saved on your device, not on our servers. You can play offline; ads and purchases need a connection.</p>
       <p>The game shows ads from Google AdMob, which may fill some of them from Unity Ads. Personalized advertising is switched off for everyone, the game does not use your advertising ID, and ads are limited to a PG content rating. Optional purchases are handled by Google Play.</p>
+      <p>If the game stops unexpectedly, a crash report goes to Google's Firebase Crashlytics so we can fix it. If you sign in to Google Play Games, your achievements and highest level are shared with Google Play Games.</p>
     </div>
     <nav aria-label="Policy sections">
-      <a href="#information">Information</a><a href="#purchases">Purchases</a><a href="#advertising">Advertising</a><a href="#choices">Choices &amp; permissions</a><a href="#children">Children</a><a href="#retention">Retention &amp; deletion</a><a href="#contact">Contact</a>
+      <a href="#information">Information</a><a href="#purchases">Purchases</a><a href="#advertising">Advertising</a><a href="#crashes">Crash reports</a><a href="#games">Play Games</a><a href="#choices">Choices &amp; permissions</a><a href="#children">Children</a><a href="#retention">Retention &amp; deletion</a><a href="#contact">Contact</a>
     </nav>
     <h2 id="information">1. Information handled by the game</h2>
     <p><strong>On your device.</strong> To remember your progress, the game saves small files in its own storage on your device. They contain:</p>
@@ -60,9 +61,10 @@
       <li>your level, coins, upgrades, number of attempts, and losses on the current level;</li>
       <li>your sound and vibration settings;</li>
       <li>how many free rewards and offers you have had on the current day, when each kind of offer was last shown, and how many full-screen ads you have seen, so the game can limit them;</li>
-      <li>a record of your purchases (see section 2).</li>
+      <li>a record of your purchases (see section 2);</li>
+      <li>your highest level, largest crew, which island bosses you have beaten, and when the game last asked you for a rating, so it can award achievements and ask at most rarely.</li>
     </ul>
-    <p>We do not upload these files to a FikraPlay Studio server, and we do not run servers that collect information from the game. The game has no chat and no account registration. It does not access your contacts, camera, microphone, photos, files or precise location. The advertising and purchase services in sections 2 and 3 handle some information of their own, as described there.</p>
+    <p>We do not upload these files to a FikraPlay Studio server, and we do not run servers that collect information from the game. The game has no chat and no account registration. It does not access your contacts, camera, microphone, photos, files or precise location. The purchase, advertising, crash-report and Play Games services in sections 2 to 5 handle some information of their own, as described there.</p>
     <p><strong>Information you send to us.</strong> If you email us, we receive your email address, your message and anything you choose to include. We use it to answer questions, solve problems and handle privacy requests. Please do not send passwords, identity documents or other personal information we don't need.</p>
     <h2 id="purchases">2. In-app purchases</h2>
     <p>Optional purchases (coin packs, a starter pack and Remove Ads) are processed by <strong>Google Play</strong>. We do not receive your card or bank details. The game keeps a record on your device of what you bought (the product and the store's transaction number), so each purchase is delivered only once and Remove Ads can be restored.</p>
@@ -83,29 +85,45 @@
       <li><strong>Diagnostics:</strong> such as launch time, hangs, energy use and how well the ad software performs.</li>
     </ul>
     <p>Read more in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a>, <a href="https://developers.google.com/admob/unity/privacy/play-data-disclosure">Google Mobile Ads' data disclosure</a> and <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's Game Player and App User Privacy Policy</a>.</p>
-    <h2 id="choices">4. Your choices and app permissions</h2>
+    <h2 id="crashes">4. Crash reports (Firebase Crashlytics)</h2>
+    <p>When the game crashes or hits a serious error, it sends a crash report to <strong>Firebase Crashlytics</strong> (Google LLC). A report contains the technical details of the error (such as a stack trace), the level you were on, the game version, your device model, Android version, orientation and free memory and storage, and identifiers for this installation of the game (a Crashlytics installation ID and a Firebase installation ID). It does not contain your name, contacts or the advertising ID.</p>
+    <p>We use crash reports only to find and fix problems. The game does not use Firebase Analytics. Read more in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+    <h2 id="games">5. Google Play Games</h2>
+    <p>The game works with <strong>Google Play Games</strong> (Google LLC) for achievements and a leaderboard of the highest level reached. If you already use Play Games, the game may sign you in automatically when it starts; otherwise it signs in only when you tap <strong>Achievements</strong> or <strong>Leaderboard</strong> in the pause menu. While you are signed in, the game sends Google your achievements and your highest level. Google shows your Play Games profile name and avatar with your score on the leaderboard, as set in your Play Games settings. We do not receive your email address or other details of your Google account.</p>
+    <p>You can play without Play Games. To manage your profile, its visibility or your data, use the Google Play Games app or your Google Account, and see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+    <h2 id="choices">6. Your choices and app permissions</h2>
     <p>Where Google's consent message is required, it asks for your advertising choices before ads are requested. If you can change your answer later, a <strong>Privacy choices</strong> button appears in the game's pause menu. Personalized ads stay off whatever you choose.</p>
     <p>Rewarded videos are always optional. The optional Remove Ads purchase and the starter pack remove banners and full-screen ads; rewarded videos remain available if you want them.</p>
-    <p>The game uses these Android permissions: internet and network state (for ads and purchases), Google Play billing (for purchases), vibration (which you can switch off in the pause menu), and permissions that let its software components finish background work. It does not request access to your camera, microphone, contacts, files or location.</p>
-    <h2 id="children">5. Children</h2>
+    <p>The game uses these Android permissions: internet and network state (for ads, purchases, crash reports and Play Games), Google Play billing (for purchases), vibration (which you can switch off in the pause menu), and permissions that let its software components finish background work. It does not request access to your camera, microphone, contacts, files or location.</p>
+    <h2 id="children">7. Children</h2>
     <p>The game is intended for players aged 18 and older and is not directed at children. We do not knowingly collect personal information from children. The game does not ask your age; the same non-personalized ads and PG filter apply to everyone.</p>
     <p>Parents or guardians can contact <a href="mailto:FikraPlayStudio@gmail.com">FikraPlayStudio@gmail.com</a> about a child's privacy, to ask what information we hold, or to ask us to delete it.</p>
-    <h2>6. Sharing, international processing and security</h2>
-    <p>Advertising information goes to Google and Unity, and purchase information goes to Google Play and Unity, as described above. Support messages are handled by our email provider. We may disclose information we hold when the law requires it, or when needed to protect security and legal rights. We do not sell personal information.</p>
-    <p>Google, Unity and our service providers may process information on servers outside your country. The advertising and purchase services encrypt information while it is sent. We take reasonable steps to protect support messages, but no system can guarantee absolute security.</p>
-    <h2 id="retention">7. Retention and deletion</h2>
+    <h2>8. Sharing, international processing and security</h2>
+    <p>Advertising information goes to Google and Unity, purchase information goes to Google Play and Unity, crash reports go to Google's Firebase Crashlytics, and Play Games information goes to Google, as described above. Support messages are handled by our email provider. We may disclose information we hold when the law requires it, or when needed to protect security and legal rights. We do not sell personal information.</p>
+    <p>Google, Unity and our service providers may process information on servers outside your country. The advertising, purchase, crash-report and Play Games services encrypt information while it is sent. We take reasonable steps to protect support messages, but no system can guarantee absolute security.</p>
+    <h2 id="retention">9. Retention and deletion</h2>
     <ul>
       <li><strong>Game progress:</strong> kept on your device until you uninstall the game or use Android's Clear storage control. If your device's own backup is switched on, it may include a copy under your device settings and Google's policies. Remove Ads can be restored through Google Play. Coins are stored only on the device and are not delivered again.</li>
       <li><strong>Purchase records:</strong> Google Play and Unity keep transaction records for as long as they need them for the purposes above and their legal obligations. Deleting the game does not delete those records. Email us about access to, or deletion of, purchase information held by Unity, and we will pass on the request or tell you how to contact Unity directly.</li>
       <li><strong>Support messages:</strong> kept as long as needed to resolve your request and meet legal, security or dispute obligations, then deleted. You can ask us to delete them sooner.</li>
+      <li><strong>Crash reports:</strong> kept by Firebase Crashlytics for 90 days, then deleted.</li>
+      <li><strong>Play Games:</strong> your achievements and scores are kept by Google with your Play Games profile until you delete them there.</li>
       <li><strong>Advertising information:</strong> kept by Google and Unity under their own rules. See <a href="https://policies.google.com/technologies/retention">Google's retention policy</a>, <a href="https://myaccount.google.com/data-and-privacy">Google's privacy controls</a> and Unity's policy linked above.</li>
     </ul>
-    <p>There is no game account to delete. To ask for access to, correction of or deletion of personal information we hold, or to object to its use, email the address below with the game's name and your request. Depending on where you live, you may have other privacy rights, including the right to complain to your data-protection authority. We cannot directly find or delete records that Google or Unity control, but we can help you reach them.</p>
-    <h2>8. This web page</h2>
+    <p>There is no game account to delete. To ask for access to, correction of or deletion of personal information we hold, or to object to its use, email the address below with the game's name and your request. Depending on where you live, you may have other privacy rights, including the right to complain to your data-protection authority. We cannot directly find or delete records that Google, Firebase or Unity control, but we can help you reach them.</p>
+    <h3 id="europe">Players in the EEA, the UK and Switzerland</h3>
+    <p>FikraPlay Studio is responsible for the information the game handles. We rely on these legal bases:</p>
+    <ul>
+      <li><strong>Consent</strong> for storing and reading information on your device for advertising. Google's consent message asks before ads are requested, and you can change your answer at any time with Privacy choices in the pause menu. If you say no, you can still play; ads stay non-personalized and may be limited.</li>
+      <li><strong>Performance of a contract</strong> for purchases you make.</li>
+      <li><strong>Legitimate interests</strong> for crash reports (keeping the game working), for Play Games while you choose to use it, for preventing fraud, and for answering your messages.</li>
+    </ul>
+    <p>You have the right to access, correct or delete your information, to restrict or object to its use, to data portability, and to withdraw consent without affecting earlier use. Email us at the address below. You can also complain to the data-protection authority where you live or work. Google and Unity may transfer information outside your country; they use safeguards such as the European Commission's Standard Contractual Clauses.</p>
+    <h2>10. This web page</h2>
     <p>This page is hosted by GitHub Pages. Opening it sends ordinary connection information, such as your IP address and browser details, to GitHub. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. We have not added ads, analytics, tracking cookies or a contact form to this page.</p>
-    <h2>9. Changes to this policy</h2>
+    <h2>11. Changes to this policy</h2>
     <p>If a future version of the game changes how information is handled, we will update this page and its date before that version is released.</p>
-    <h2 id="contact">10. Contact FikraPlay Studio</h2>
+    <h2 id="contact">12. Contact FikraPlay Studio</h2>
     <div class="contact">
       <p><strong>Developer:</strong> FikraPlay Studio<br><strong>Game:</strong> Crabs Ahoy: Pirate Shooter<br><strong>Privacy, support and parent requests:</strong> <a href="mailto:FikraPlayStudio@gmail.com">FikraPlayStudio@gmail.com</a></p>
       <p>For a privacy request, put “Crabs Ahoy Privacy” in the subject and describe your request.</p>
